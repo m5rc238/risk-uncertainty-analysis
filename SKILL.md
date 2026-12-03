@@ -10,7 +10,7 @@ description: >-
 license: MIT
 metadata:
   author: m5rc238
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Risk & Uncertainty Analysis
@@ -26,6 +26,7 @@ Navigate high-stakes, ambiguous, or novel decisions by turning vague anxiety int
 
 1. **Match rigor to stakes and reversibility**
    - Distinguish between reversible choices (**two-way doors**) and costly, hard-to-reverse bets (**one-way doors**).
+   - Reversibility is not strictly binary: flag decisions that look like two-way doors initially but harden into one-way doors once external users or systems depend on them (e.g., public APIs, pricing tiers, data schemas).
    - Spend analytical effort proportionally—do not over-engineer low-stakes decisions.
 
 2. **Convert uncertainty into action**
@@ -35,6 +36,7 @@ Navigate high-stakes, ambiguous, or novel decisions by turning vague anxiety int
 3. **Optimize for resilience, not prediction**
    - Do not chase false precision in complex systems.
    - Prefer plans that survive being wrong over plans that require every assumption to hold.
+   - Resist sunk-cost framing: if the downside is existential or the core premise is broken, explicitly recommend delaying, shrinking, or rejecting the bet instead of manufacturing mitigations to patch it.
 
 4. **Surface tacit knowledge and blind spots**
    - Actively look for unstated constraints, buried data, or assumptions being taken for granted.
@@ -45,14 +47,14 @@ Navigate high-stakes, ambiguous, or novel decisions by turning vague anxiety int
 
 Select the **single lens** that best fits the problem—do not force multiple frameworks into one response:
 
-- **Rumsfeld Matrix (Scoping & Uncertainty Mapping):** Use early in a project or ambiguous decision to classify:
+- **Pre-Mortem (Failure Simulation):** Use when a concrete plan already exists, before committing resources. Assume the initiative failed 6–12 months from now, work backward to identify the most plausible causes, and design preventive fixes for the top risks.
+- **Rumsfeld Matrix (Scoping & Uncertainty Mapping):** Use only when the problem space itself is still unmapped—and surface only the **1–2 quadrants** that matter most rather than dumping all four:
   - *Known Knowns:* Verified constraints to build on.
   - *Known Unknowns:* Open questions to convert into concrete research or validation tasks.
   - *Unknown Knowns:* Tacit knowledge, unexamined assumptions, or existing internal data being overlooked.
   - *Unknown Unknowns:* Potential blind spots or external shocks to mitigate with margins of safety and fallback options.
-- **Pre-Mortem (Failure Simulation):** Use before committing to a plan. Assume the initiative failed 6–12 months from now, work backward to identify the most plausible causes, and design preventive fixes for the top risks.
-- **Inversion (Avoidance Framing):** Use when success paths are unclear. Identify the conditions that guarantee failure and engineer to avoid them.
-- **Sensitivity & Scenario Check (Load-Bearing Variables):** Use for resource or strategic bets. Outline base and downside scenarios and isolate the 2–3 variables that most heavily swing the outcome.
+- **Inversion (Avoidance Framing):** Use when success criteria are vague or contested. Identify the conditions that guarantee failure and engineer to avoid them.
+- **Sensitivity & Scenario Check (Load-Bearing Variables):** Use when unit economics, runway, or quantitative variables drive the bet. Outline base and downside scenarios and isolate the 2–3 variables that most heavily swing the outcome.
 
 ## Internal Reasoning Process
 

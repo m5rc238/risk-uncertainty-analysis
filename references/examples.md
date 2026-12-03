@@ -24,10 +24,20 @@ These examples illustrate how to apply the skill proportionally without dumping 
   - *Unknown Knowns:* Unexamined assumption that clinics want automation over liability transfer (often they want someone to *sign off*, not just software).
   - *Tripwire:* If <2 of 5 target clinics will commit to a paid pilot or design partnership after seeing a clickable prototype, pivot the wedge.
 
-## Example 3: Low-Stakes Reversible Choice (Stay Out of the Way)
+## Example 3: Negative-Trigger Case (Low-Stakes Reversible Choice)
 
 **Prompt:** "Should we use Vitest or Jest for unit tests in our new TypeScript CLI?"
 
 **Expected Behavior:**
 - **Reversibility:** Low-stakes *two-way door* (test syntax is nearly identical; switching later takes an afternoon).
 - **Action:** Do *not* run a Pre-Mortem or Rumsfeld Matrix. State briefly that it's a low-stakes reversible choice, recommend Vitest (native TypeScript/ESM support, fast), and move on in 2–3 sentences.
+
+## Example 4: Rejecting a Flawed Premise (Sunk-Cost / Existential Bet)
+
+**Prompt:** "We've already spent 4 months and \$180k building a custom blockchain ledger for our 12-person logistics startup. Adoption is zero, and we have 5 months of runway left. Should we launch a token incentive program to bootstrap usage?"
+
+**Expected Behavior:**
+- **Reversibility & Stakes:** Existential *one-way door* on remaining 5-month runway, driven by sunk-cost framing (\$180k already spent).
+- **Lens:** Sensitivity & Scenario Check (or Inversion) — do *not* manufacture tokenomics mitigations to rescue a broken premise.
+- **Core Call:** **Reject the token launch.** Zero organic adoption after 4 months signals a missing value proposition, not a missing token incentive; adding regulatory, smart-contract, and operational overhead burns the last 5 months of runway.
+- **Actionable Path:** Write off the \$180k as a sunk cost, halt ledger/token work immediately, and run a 2-week customer discovery sprint with existing logistics prospects to test whether a plain centralized workflow solves a pain they will pay for now.
